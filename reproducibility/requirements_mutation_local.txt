@@ -1,0 +1,5 @@
+﻿# Post-hoc local mutation/sensitivity environment.
+# Runtime used Python 3.12.16.
+pytest==9.2.0
+coverage==7.18.0
+mutmut==3.10.0

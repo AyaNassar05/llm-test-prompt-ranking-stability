@@ -1,0 +1,4 @@
+﻿# Known original evaluation dependencies, as reported in the notebook/author notes.
+# Python 3.13.16 was logged in Google Colab.
+pytest==9.2.0
+coverage==7.17.5
