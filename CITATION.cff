@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use this research artifact, please cite it as follows."
+title: "Stability of Prompting Strategy Rankings for Automated Unit Test Generation Across LLM Versions"
+authors:
+  - family-names: Nassar
+    given-names: Aya
+  - family-names: Ihab
+    given-names: Sohaila
+date-released: 2026-12-09
+type: software
+repository-code: "https://github.com/AyaNassar05/llm-test-prompt-ranking-stability"
