@@ -1,0 +1,7 @@
+﻿"model","strategy","records","syntax_valid_n","syntax_valid_pct","all_tests_passed_n","all_tests_passed_pct","coverage_n","mean_line_coverage_pct","mean_latency_seconds"
+"CodeQwen1.5-7B-Chat","Chain-of-Thought","60","57","95","29","48.3","53","99.79","19.8"
+"CodeQwen1.5-7B-Chat","Few-Shot","60","54","90","25","41.7","49","99.77","20.59"
+"CodeQwen1.5-7B-Chat","Zero-Shot","60","58","96.7","25","41.7","55","99.8","21.06"
+"Qwen2.5-Coder-7B-Instruct","Chain-of-Thought","60","60","100","32","53.3","57","100","11.74"
+"Qwen2.5-Coder-7B-Instruct","Few-Shot","60","59","98.3","30","50","58","94.25","11.35"
+"Qwen2.5-Coder-7B-Instruct","Zero-Shot","60","60","100","37","61.7","56","100","11.95"
