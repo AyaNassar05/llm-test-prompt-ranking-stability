@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1220" height="560" viewBox="0 0 1220 560">
+<rect width="100%" height="100%" fill="white"/>
+<text x="610.0" y="32" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" fill="#222" font-weight="bold">Evaluation outcomes by model and prompting strategy</text>
+<text x="610.0" y="56" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" fill="#555" font-weight="normal">Percentages on a 0–100 scale. Coverage N varies; mutation scores are post-hoc raw tool scores.</text>
+<text x="225.0" y="100" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" fill="#222" font-weight="bold">All-tests-pass rate</text>
+<line x1="116.0" y1="130" x2="116.0" y2="373" stroke="#ddd"/>
+<text x="116.0" y="123" text-anchor="middle" font-family="Arial, sans-serif" font-size="10" fill="#222" font-weight="normal">0</text>
+<line x1="248.5" y1="130" x2="248.5" y2="373" stroke="#ddd"/>
+<text x="248.5" y="123" text-anchor="middle" font-family="Arial, sans-serif" font-size="10" fill="#222" font-weight="normal">50</text>
+<line x1="381.0" y1="130" x2="381.0" y2="373" stroke="#ddd"/>
+<text x="381.0" y="123" text-anchor="middle" font-family="Arial, sans-serif" font-size="10" fill="#222" font-weight="normal">100</text>
+<text x="109" y="160" text-anchor="end" font-family="Arial, sans-serif" font-size="10" fill="#333" font-weight="normal">CQ Zero-Shot</text>
+<rect x="116" y="145" width="110.4" height="19" rx="2" fill="#2F6B9A"/>
+<text x="231.4255" y="159" text-anchor="start" font-family="Arial, sans-serif" font-size="10" fill="#222" font-weight="normal">41.7%</text>
+<text x="109" y="199" text-anchor="end" font-family="Arial, sans-serif" font-size="10" fill="#333" font-weight="normal">CQ Few-Shot</text>
+<rect x="116" y="184" width="110.4" height="19" rx="2" fill="#D08B28"/>
+<text x="231.4255" y="198" text-anchor="start" font-family="Arial, sans-serif" font-size="10" fill="#222" font-weight="normal">41.7%</text>
+<text x="109" y="238" text-anchor="end" font-family="Arial, sans-serif" font-size="10" fill="#333" font-weight="normal">CQ CoT</text>
+<rect x="116" y="223" width="128.1" height="19" rx="2" fill="#438A68"/>
+<text x="249.0745" y="237" text-anchor="start" font-family="Arial, sans-serif" font-size="10" fill="#222" font-weight="normal">48.3%</text>
+<text x="109" y="277" text-anchor="end" font-family="Arial, sans-serif" font-size="10" fill="#333" font-weight="normal">Q25 Zero-Shot</text>
+<rect x="116" y="262" width="163.4" height="19" rx="2" fill="#2F6B9A"/>
+<text x="284.4255" y="276" text-anchor="start" font-family="Arial, sans-serif" font-size="10" fill="#222" font-weight="normal">61.7%</text>
+<text x="109" y="316" text-anchor="end" font-family="Arial, sans-serif" font-size="10" fill="#333" font-weight="normal">Q25 Few-Shot</text>
+<rect x="116" y="301" width="132.5" height="19" rx="2" fill="#D08B28"/>
+<text x="253.5" y="315" text-anchor="start" font-family="Arial, sans-serif" font-size="10" fill="#222" font-weight="normal">50.0%</text>
+<text x="109" y="355" text-anchor="end" font-family="Arial, sans-serif" font-size="10" fill="#333" font-weight="normal">Q25 CoT</text>
+<rect x="116" y="340" width="141.3" height="19" rx="2" fill="#438A68"/>
+<text x="262.3245" y="354" text-anchor="start" font-family="Arial, sans-serif" font-size="10" fill="#222" font-weight="normal">53.3%</text>
+<text x="630.0" y="100" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" fill="#222" font-weight="bold">Statement coverage</text>
+<line x1="521.0" y1="130" x2="521.0" y2="373" stroke="#ddd"/>
+<text x="521.0" y="123" text-anchor="middle" font-family="Arial, sans-serif" font-size="10" fill="#222" font-weight="normal">0</text>
+<line x1="653.5" y1="130" x2="653.5" y2="373" stroke="#ddd"/>
+<text x="653.5" y="123" text-anchor="middle" font-family="Arial, sans-serif" font-size="10" fill="#222" font-weight="normal">50</text>
+<line x1="786.0" y1="130" x2="786.0" y2="373" stroke="#ddd"/>
+<text x="786.0" y="123" text-anchor="middle" font-family="Arial, sans-serif" font-size="10" fill="#222" font-weight="normal">100</text>
+<text x="514" y="160" text-anchor="end" font-family="Arial, sans-serif" font-size="10" fill="#333" font-weight="normal">CQ Zero-Shot</text>
+<rect x="521" y="145" width="264.5" height="19" rx="2" fill="#2F6B9A"/>
+<text x="790.47" y="159" text-anchor="start" font-family="Arial, sans-serif" font-size="10" fill="#222" font-weight="normal">99.8%</text>
+<text x="514" y="199" text-anchor="end" font-family="Arial, sans-serif" font-size="10" fill="#333" font-weight="normal">CQ Few-Shot</text>
+<rect x="521" y="184" width="264.4" height="19" rx="2" fill="#D08B28"/>
+<text x="790.3905" y="198" text-anchor="start" font-family="Arial, sans-serif" font-size="10" fill="#222" font-weight="normal">99.8%</text>
+<text x="514" y="238" text-anchor="end" font-family="Arial, sans-serif" font-size="10" fill="#333" font-weight="normal">CQ CoT</text>
+<rect x="521" y="223" width="264.4" height="19" rx="2" fill="#438A68"/>
+<text x="790.4435000000001" y="237" text-anchor="start" font-family="Arial, sans-serif" font-size="10" fill="#222" font-weight="normal">99.8%</text>
+<text x="514" y="277" text-anchor="end" font-family="Arial, sans-serif" font-size="10" fill="#333" font-weight="normal">Q25 Zero-Shot</text>
+<rect x="521" y="262" width="265.0" height="19" rx="2" fill="#2F6B9A"/>
+<text x="791.0" y="276" text-anchor="start" font-family="Arial, sans-serif" font-size="10" fill="#222" font-weight="normal">100.0%</text>
+<text x="514" y="316" text-anchor="end" font-family="Arial, sans-serif" font-size="10" fill="#333" font-weight="normal">Q25 Few-Shot</text>
+<rect x="521" y="301" width="249.8" height="19" rx="2" fill="#D08B28"/>
+<text x="775.7625" y="315" text-anchor="start" font-family="Arial, sans-serif" font-size="10" fill="#222" font-weight="normal">94.2%</text>
+<text x="514" y="355" text-anchor="end" font-family="Arial, sans-serif" font-size="10" fill="#333" font-weight="normal">Q25 CoT</text>
+<rect x="521" y="340" width="265.0" height="19" rx="2" fill="#438A68"/>
+<text x="791.0" y="354" text-anchor="start" font-family="Arial, sans-serif" font-size="10" fill="#222" font-weight="normal">100.0%</text>
+<text x="1035.0" y="100" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" fill="#222" font-weight="bold">Mutation score</text>
+<line x1="926.0" y1="130" x2="926.0" y2="373" stroke="#ddd"/>
+<text x="926.0" y="123" text-anchor="middle" font-family="Arial, sans-serif" font-size="10" fill="#222" font-weight="normal">0</text>
+<line x1="1058.5" y1="130" x2="1058.5" y2="373" stroke="#ddd"/>
+<text x="1058.5" y="123" text-anchor="middle" font-family="Arial, sans-serif" font-size="10" fill="#222" font-weight="normal">50</text>
+<line x1="1191.0" y1="130" x2="1191.0" y2="373" stroke="#ddd"/>
+<text x="1191.0" y="123" text-anchor="middle" font-family="Arial, sans-serif" font-size="10" fill="#222" font-weight="normal">100</text>
+<text x="919" y="160" text-anchor="end" font-family="Arial, sans-serif" font-size="10" fill="#333" font-weight="normal">CQ Zero-Shot</text>
+<rect x="926" y="145" width="122.0" height="19" rx="2" fill="#2F6B9A"/>
+<text x="1052.9795" y="159" text-anchor="start" font-family="Arial, sans-serif" font-size="10" fill="#222" font-weight="normal">46.0%</text>
+<text x="919" y="199" text-anchor="end" font-family="Arial, sans-serif" font-size="10" fill="#333" font-weight="normal">CQ Few-Shot</text>
+<rect x="926" y="184" width="119.9" height="19" rx="2" fill="#D08B28"/>
+<text x="1050.886" y="198" text-anchor="start" font-family="Arial, sans-serif" font-size="10" fill="#222" font-weight="normal">45.2%</text>
+<text x="919" y="238" text-anchor="end" font-family="Arial, sans-serif" font-size="10" fill="#333" font-weight="normal">CQ CoT</text>
+<rect x="926" y="223" width="138.3" height="19" rx="2" fill="#438A68"/>
+<text x="1069.277" y="237" text-anchor="start" font-family="Arial, sans-serif" font-size="10" fill="#222" font-weight="normal">52.2%</text>
+<text x="919" y="277" text-anchor="end" font-family="Arial, sans-serif" font-size="10" fill="#333" font-weight="normal">Q25 Zero-Shot</text>
+<rect x="926" y="262" width="149.9" height="19" rx="2" fill="#2F6B9A"/>
+<text x="1080.8575" y="276" text-anchor="start" font-family="Arial, sans-serif" font-size="10" fill="#222" font-weight="normal">56.5%</text>
+<text x="919" y="316" text-anchor="end" font-family="Arial, sans-serif" font-size="10" fill="#333" font-weight="normal">Q25 Few-Shot</text>
+<rect x="926" y="301" width="146.7" height="19" rx="2" fill="#D08B28"/>
+<text x="1077.704" y="315" text-anchor="start" font-family="Arial, sans-serif" font-size="10" fill="#222" font-weight="normal">55.4%</text>
+<text x="919" y="355" text-anchor="end" font-family="Arial, sans-serif" font-size="10" fill="#333" font-weight="normal">Q25 CoT</text>
+<rect x="926" y="340" width="133.0" height="19" rx="2" fill="#438A68"/>
+<text x="1064.03" y="354" text-anchor="start" font-family="Arial, sans-serif" font-size="10" fill="#222" font-weight="normal">50.2%</text>
+<rect x="385" y="500" width="16" height="16" fill="#2F6B9A"/>
+<text x="408" y="513" text-anchor="start" font-family="Arial, sans-serif" font-size="12" fill="#222" font-weight="normal">Zero-Shot</text>
+<rect x="545" y="500" width="16" height="16" fill="#D08B28"/>
+<text x="568" y="513" text-anchor="start" font-family="Arial, sans-serif" font-size="12" fill="#222" font-weight="normal">Few-Shot</text>
+<rect x="705" y="500" width="16" height="16" fill="#438A68"/>
+<text x="728" y="513" text-anchor="start" font-family="Arial, sans-serif" font-size="12" fill="#222" font-weight="normal">CoT</text>
+<text x="610.0" y="540" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" fill="#555" font-weight="normal">CQ = CodeQwen1.5-7B-Chat; Q25 = Qwen2.5-Coder-7B-Instruct</text>
+</svg>
