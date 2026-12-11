@@ -1,0 +1,5 @@
+model,analysis,tasks_used,zero_shot,few_shot,chain_of_thought,first
+Qwen/CodeQwen1.5-7B-Chat,all runs,30,38.89,37.78,44.44,chain_of_thought
+Qwen/CodeQwen1.5-7B-Chat,without capped outputs,29,40.23,40.8,46.55,chain_of_thought
+Qwen/Qwen2.5-Coder-7B-Instruct,all runs,30,61.11,50.0,54.44,zero_shot
+Qwen/Qwen2.5-Coder-7B-Instruct,without capped outputs,30,61.11,50.56,54.44,zero_shot

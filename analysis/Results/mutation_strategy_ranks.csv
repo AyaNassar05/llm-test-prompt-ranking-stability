@@ -1,0 +1,7 @@
+model,strategy,overall_mutation_score_pct,rank
+Qwen/CodeQwen1.5-7B-Chat,chain_of_thought,53.57,1.0
+Qwen/CodeQwen1.5-7B-Chat,zero_shot,47.02,2.0
+Qwen/CodeQwen1.5-7B-Chat,few_shot,45.83,3.0
+Qwen/Qwen2.5-Coder-7B-Instruct,chain_of_thought,58.53,1.0
+Qwen/Qwen2.5-Coder-7B-Instruct,zero_shot,56.55,2.0
+Qwen/Qwen2.5-Coder-7B-Instruct,few_shot,55.36,3.0

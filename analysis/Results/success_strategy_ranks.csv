@@ -1,0 +1,7 @@
+model,strategy,success_mean,rank
+Qwen/CodeQwen1.5-7B-Chat,chain_of_thought,44.444,1.0
+Qwen/CodeQwen1.5-7B-Chat,zero_shot,38.889,2.0
+Qwen/CodeQwen1.5-7B-Chat,few_shot,37.778,3.0
+Qwen/Qwen2.5-Coder-7B-Instruct,zero_shot,61.111,1.0
+Qwen/Qwen2.5-Coder-7B-Instruct,chain_of_thought,54.444,2.0
+Qwen/Qwen2.5-Coder-7B-Instruct,few_shot,50.0,3.0

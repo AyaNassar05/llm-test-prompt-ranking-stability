@@ -1,0 +1,7 @@
+model,strategy,latency_mean,rank
+Qwen/CodeQwen1.5-7B-Chat,chain_of_thought,19.684,1.0
+Qwen/CodeQwen1.5-7B-Chat,few_shot,20.024,2.0
+Qwen/CodeQwen1.5-7B-Chat,zero_shot,20.886,3.0
+Qwen/Qwen2.5-Coder-7B-Instruct,few_shot,11.109,1.0
+Qwen/Qwen2.5-Coder-7B-Instruct,chain_of_thought,11.525,2.0
+Qwen/Qwen2.5-Coder-7B-Instruct,zero_shot,11.616,3.0

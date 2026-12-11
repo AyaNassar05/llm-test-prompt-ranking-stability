@@ -1,0 +1,7 @@
+model,strategy,mean,std
+Qwen/CodeQwen1.5-7B-Chat,chain_of_thought,19.684,7.009
+Qwen/CodeQwen1.5-7B-Chat,few_shot,20.024,8.814
+Qwen/CodeQwen1.5-7B-Chat,zero_shot,20.886,7.395
+Qwen/Qwen2.5-Coder-7B-Instruct,chain_of_thought,11.525,2.896
+Qwen/Qwen2.5-Coder-7B-Instruct,few_shot,11.109,4.154
+Qwen/Qwen2.5-Coder-7B-Instruct,zero_shot,11.616,3.392

@@ -1,0 +1,4 @@
+strategy,qwen25_minus_codeqwen_pp,ci95_low,ci95_high,interval_includes_zero
+zero_shot,22.22,1.11,42.22,False
+few_shot,12.22,-3.33,27.78,True
+chain_of_thought,10.0,-10.0,28.89,True

@@ -1,0 +1,7 @@
+model,contrast,tasks_used,difference,ci95_low,ci95_high,interval_includes_zero,tasks_first_better,ties,tasks_second_better
+Qwen/CodeQwen1.5-7B-Chat,Zero-Shot - Few-Shot,29,-0.575,-17.241,15.517,True,10,10,9
+Qwen/CodeQwen1.5-7B-Chat,Zero-Shot - CoT,29,-6.322,-19.54,5.747,True,6,14,9
+Qwen/CodeQwen1.5-7B-Chat,Few-Shot - CoT,29,-5.747,-21.264,9.195,True,8,12,9
+Qwen/Qwen2.5-Coder-7B-Instruct,Zero-Shot - Few-Shot,30,10.556,-2.222,24.444,True,9,17,4
+Qwen/Qwen2.5-Coder-7B-Instruct,Zero-Shot - CoT,30,6.667,-1.111,15.556,True,6,23,1
+Qwen/Qwen2.5-Coder-7B-Instruct,Few-Shot - CoT,30,-3.889,-16.667,8.333,True,7,15,8

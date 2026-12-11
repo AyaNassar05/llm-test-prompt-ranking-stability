@@ -1,0 +1,4 @@
+Metric,Rep 1,Rep 2,Rep 3
+Success Rate,-0.333,0.333,0.333
+Generation Latency,0.333,-1.0,0.333
+Line Coverage,-0.5,0.816,
