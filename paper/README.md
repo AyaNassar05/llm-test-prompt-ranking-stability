@@ -1,3 +1,3 @@
 # Paper
 
-The current Markdown manuscript is `manuscript.md`.
+The Final Paper.
