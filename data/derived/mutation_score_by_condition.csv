@@ -1,0 +1,7 @@
+group,model,strategy,baseline_passing_test_files,targets_with_at_least_one_passing_test,benchmark_targets,targets_with_mutants,mutants_total,mutants_killed,mutants_survived,mutants_no_tests,mutants_timed_out,mutants_skipped,mutants_unclassified,overall_mutation_score_pct,mutation_score_test_reached_pct
+codeqwen_zero_shot,Qwen/CodeQwen1.5-7B-Chat,zero_shot,35,18,30,29,504,237,24,243,0,0,0,47.02,90.80
+codeqwen_few_shot,Qwen/CodeQwen1.5-7B-Chat,few_shot,34,18,30,29,504,230,46,227,1,0,0,45.83,83.39
+codeqwen_cot,Qwen/CodeQwen1.5-7B-Chat,chain_of_thought,40,18,30,29,504,270,47,187,0,0,0,53.57,85.17
+qwen25_zero_shot,Qwen/Qwen2.5-Coder-7B-Instruct,zero_shot,55,19,30,29,504,285,72,147,0,0,0,56.55,79.83
+qwen25_few_shot,Qwen/Qwen2.5-Coder-7B-Instruct,few_shot,45,20,30,29,504,278,73,152,1,0,0,55.36,79.26
+qwen25_cot,Qwen/Qwen2.5-Coder-7B-Instruct,chain_of_thought,49,20,30,29,504,295,69,140,0,0,0,58.53,81.04
