@@ -1,0 +1,6 @@
+pandas>=2.0
+numpy>=1.24
+matplotlib>=3.7
+scipy>=1.10
+nbformat>=5.0
+# tested with: pandas 3.0.6, numpy 2.5.4, matplotlib 3.11.2, scipy 1.18.1, Python 3.12
