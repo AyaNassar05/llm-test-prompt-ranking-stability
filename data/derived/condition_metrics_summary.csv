@@ -1,7 +1,0 @@
-﻿model,strategy,records,syntax_valid_n,syntax_valid_pct,all_tests_passed_n,all_tests_passed_pct,coverage_n,mean_line_coverage_pct,body_coverage_n,mean_body_only_coverage_pct,mean_latency_seconds,median_latency_seconds,sd_latency_seconds,mutants_total,overall_mutation_score_pct,mutation_score_test_reached_pct
-Qwen/CodeQwen1.5-7B-Chat,zero_shot,60,58,96.67,25,41.67,55,99.80,55,99.77,21.06,18.95,7.32,504,46.03,90.62
-Qwen/CodeQwen1.5-7B-Chat,few_shot,60,54,90.00,25,41.67,49,99.77,49,99.74,20.59,16.19,9.01,504,45.24,82.31
-Qwen/CodeQwen1.5-7B-Chat,chain_of_thought,60,57,95.00,29,48.33,53,99.79,53,99.76,19.80,18.32,6.95,504,52.18,84.84
-Qwen/Qwen2.5-Coder-7B-Instruct,zero_shot,60,60,100.00,37,61.67,56,100.00,56,100.00,11.95,10.88,3.76,504,56.55,79.83
-Qwen/Qwen2.5-Coder-7B-Instruct,few_shot,60,59,98.33,30,50.00,58,94.25,58,91.38,11.35,10.04,4.41,504,55.36,79.26
-Qwen/Qwen2.5-Coder-7B-Instruct,chain_of_thought,60,60,100.00,32,53.33,57,100.00,57,100.00,11.74,11.18,2.82,504,50.20,78.09
