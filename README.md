@@ -26,7 +26,7 @@ These are exploratory results from a 30-task subset. The two models are from dif
 
 | Path | Contents |
 |---|---|
-| `paper/` | Current Markdown manuscript; it links to the saved figures in `analysis/Figures/` |
+| `paper/` | Current Markdown manuscript|
 | `analysis/Notebooks/` | Colab launcher notebook |
 | `analysis/Results/` | Saved condition summaries, ranking tables, bootstrap comparisons, and `RESULTS_SUMMARY.md` |
 | `analysis/Figures/` | Six saved plots for pass rate, latency, coverage, mutation score, test-reached mutation score, and rank agreement |
