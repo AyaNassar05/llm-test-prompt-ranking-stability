@@ -1,7 +1,0 @@
-﻿model,strategy,coverage_n,mean_body_only_coverage_pct
-Qwen/CodeQwen1.5-7B-Chat,zero_shot,55,99.77
-Qwen/CodeQwen1.5-7B-Chat,few_shot,49,99.74
-Qwen/CodeQwen1.5-7B-Chat,chain_of_thought,53,99.76
-Qwen/Qwen2.5-Coder-7B-Instruct,zero_shot,56,100.00
-Qwen/Qwen2.5-Coder-7B-Instruct,few_shot,58,91.38
-Qwen/Qwen2.5-Coder-7B-Instruct,chain_of_thought,57,100.00
