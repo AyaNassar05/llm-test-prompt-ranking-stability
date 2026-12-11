@@ -1,7 +1,0 @@
-model,contrast_first_minus_second,difference_percentage_points_task_mean,bootstrap_95ci_low,bootstrap_95ci_high,tasks_with_generated_mutants,resamples,seed
-Qwen/CodeQwen1.5-7B-Chat,chain_of_thought minus zero_shot,-0.89,-18.46,16.69,29,10000,20261208
-Qwen/CodeQwen1.5-7B-Chat,chain_of_thought minus few_shot,0.84,-17.12,18.32,29,10000,20261208
-Qwen/CodeQwen1.5-7B-Chat,zero_shot minus few_shot,1.73,-20.86,24.29,29,10000,20261208
-Qwen/Qwen2.5-Coder-7B-Instruct,chain_of_thought minus zero_shot,-3.28,-16.38,7.07,29,10000,20261208
-Qwen/Qwen2.5-Coder-7B-Instruct,chain_of_thought minus few_shot,-6.17,-22.48,9.15,29,10000,20261208
-Qwen/Qwen2.5-Coder-7B-Instruct,zero_shot minus few_shot,-2.89,-17.41,10.71,29,10000,20261208
