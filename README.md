@@ -1,53 +1,181 @@
-# Prompting Strategy Rankings for LLM-Generated Unit Tests
+# Prompting Strategy Rankings for LLM-Generated Unit Tests: An Exploratory Comparison of Two Qwen Models
 
-This repository contains the manuscript and saved research artifacts for an exploratory comparison of three prompting strategies for Python unit-test generation across two Qwen code models.
+This repository contains the research manuscript, experimental data, and supporting analysis artifacts for an empirical study comparing three prompting strategies for automated Python unit-test generation using two Qwen-family code models.
 
-The experiment uses 30 selected HumanEval+ tasks, three strategies (Zero-Shot, Few-Shot, and Chain-of-Thought), three repetitions, and two models: `Qwen/CodeQwen1.5-7B-Chat` and `Qwen/Qwen2.5-Coder-7B-Instruct`. The final checkpoint contains **540 runs**. Its first 360 records match the earlier checkpoint, with 180 third-repetition records appended.
+The study compares **Zero-Shot**, **Few-Shot**, and **Chain-of-Thought (CoT)** prompting strategies using:
 
-## Main results
+- **CodeQwen1.5-7B-Chat**
+- **Qwen2.5-Coder-7B-Instruct**
 
+The experiment uses 30 selected tasks from the HumanEvalPlus benchmark. Each task–model–strategy condition was repeated three times, resulting in **540 generation records**.
+
+## Main Findings
+
+The final experiment produced the following overall results:
+
+- **540 total generation records**, covering 30 tasks, 2 models, 3 prompting strategies, and 3 repetitions.
 - **522/540 outputs (96.7%)** were syntactically valid.
-- **258/540 generated test files (47.8%)** passed every test against the reference implementation.
-- **494 files** produced usable line coverage. Their individual test outcomes were **1,932/2,325 passed (83.1%)**.
-- Across the six model–strategy conditions, post-hoc mutation scores ranged from **45.83% to 58.53%**. These scores use 504 mutants per condition and only suites that passed the unmodified baseline.
-- The strategy with the highest observed pass rate differed by model: CoT for CodeQwen1.5 (44.4%) and Zero-Shot for Qwen2.5-Coder (61.1%). Task-level bootstrap intervals for within-model strategy contrasts did not exclude zero. The results therefore do not establish one best strategy or demonstrate genuine ranking instability.
+- **258/540 generated test suites (47.8%)** passed all tests against the reference implementation.
+- **494 runs** had usable line-coverage measurements.
+- Across the usable runs, **1,932 out of 2,325 individual tests (83.1%)** passed.
+- Supplementary mutation-testing scores ranged from **45.83% to 58.53%** across the six model–strategy conditions.
 
-These are exploratory results from a 30-task subset. The two models are from different Qwen generations; the comparison does not isolate the effect of a single model update.
+The results indicate that the best-performing prompting strategy differed between the two models. However, the statistical analysis did not establish a clear overall difference between the strategies.
 
-## Study workflow
+The study does not identify one universally best prompting strategy or establish that strategy rankings are genuinely unstable.
 
-1. Start from the 164-task HumanEvalPlus dataset. `reproducibility/prompt_builder.py` calculates a custom structural-complexity proxy by counting `If`, `For`, `While`, `Try`, `BoolOp`, and `Compare` AST nodes in each task prompt plus canonical solution.
-2. Sort by `(complexity_score, task_id)`, split into strata of 54, 55, and 55 tasks, sample 10 from each using seed 42, then sort the selected tasks by numeric task ID. The same 30 tasks are used in every condition.
-3. Build 90 task–strategy prompts and generate three repetitions per prompt on each model. The generation record includes model revision, seed, prompt hash, output, token count, and elapsed time.
-4. Evaluate syntax, pytest execution, line coverage, and generation latency. Syntax-invalid outputs, timeouts, inline implementations, and test failures are not counted as all-tests-pass.
-5. Run supplementary mutation testing on baseline-passing suites. Bootstrap comparisons resample tasks 10,000 times with seed `20261208`. Token-limit and output-extraction sensitivities are documented in the analysis results and manuscript.
+These findings should be interpreted as exploratory evidence because the experiment is limited to 30 benchmark tasks and two Qwen models from different generations. Therefore, the comparison does not isolate the effect of a single model update.
 
-## Repository map
+## Research Questions
+
+The study investigates two research questions:
+
+- **RQ1:** How do Zero-Shot, Few-Shot, and Chain-of-Thought prompting strategies perform in terms of test validity, test success, code coverage, generation time, and mutation score for each model?
+- **RQ2:** Do prompting strategies maintain the same performance ranking across the two models and repeated experiments, and how reliable are the observed differences?
+
+RQ2 is exploratory. Ranking agreement and top-rank frequencies are treated as descriptive evidence rather than conclusive proof of ranking stability.
+
+## Experimental Workflow
+
+1. **Benchmark selection:** The study starts with the 164-task HumanEvalPlus dataset.
+
+2. **Task complexity estimation:** A custom structural-complexity proxy is calculated using Python AST nodes. The counted node types are `If`, `For`, `While`, `Try`, `BoolOp`, and `Compare`.
+
+3. **Stratified sampling:** Tasks are sorted by `(complexity_score, task_id)` and divided into three strata containing 54, 55, and 55 tasks. Ten tasks are sampled from each stratum without replacement using seed 42. The final selected set contains 30 tasks.
+
+4. **Prompt construction:** Three prompting strategies are prepared for every selected task:
+   - Zero-Shot
+   - Few-Shot
+   - Chain-of-Thought (CoT)
+
+   Each prompt requests a complete pytest file containing three to five test functions and covering normal, boundary, and edge cases within the documented input domain.
+
+5. **Model generation:** Each of the 90 task–strategy prompts is executed three times on each of the two pinned Qwen models.
+
+   This produces:
+
+   `30 tasks × 3 strategies × 3 repetitions × 2 models = 540 records`
+
+6. **Test execution:** Generated test files are evaluated against their corresponding reference implementations. The final evaluation uses a 30-second timeout per file.
+
+7. **Quality evaluation:** The experiment measures:
+   - Syntax validity
+   - All-tests-pass rate
+   - Statement line coverage
+   - Generation latency
+   - Supplementary mutation score
+
+8. **Statistical analysis:** Strategy comparisons use task-level results averaged across the three repetitions. Bootstrap analysis uses 10,000 resamples and seed `20261208`.
+
+9. **Mutation testing:** Mutation testing is conducted as a supplementary post-hoc analysis on suites that pass the unmodified target.
+
+10. **Reporting:** Results are analyzed and presented in the final research manuscript, including the study's limitations and exploratory findings.
+
+## Model and Generation Configuration
+
+The experiment uses two pinned Qwen-family models:
+
+| Model | Abbreviation |
+|---|---|
+| CodeQwen1.5-7B-Chat | CQ1.5 |
+| Qwen2.5-Coder-7B-Instruct | Q2.5C |
+
+Generation was performed using a Google Colab Tesla T4 GPU.
+
+The logged generation settings were:
+
+| Parameter | Value |
+|---|---|
+| `max_new_tokens` | 512 |
+| `temperature` | 0.2 |
+| `top_p` | 0.95 |
+| `top_k` | 50 |
+| Repetitions per condition | 3 |
+| Timeout per generated test file | 30 seconds |
+
+The quantization mode and bit width were not recorded in the retained experiment artifacts.
+
+## Evaluation Metrics
+
+The study evaluates generated test suites using multiple complementary measures:
+
+| Metric | Purpose |
+|---|---|
+| Syntax validity | Checks whether generated test files contain valid Python syntax. |
+| All-tests-pass rate | Measures the proportion of generated suites that pass all tests against the reference implementation. |
+| Statement line coverage | Measures the proportion of executable statements reached by the generated tests. |
+| Generation latency | Measures the time required to generate test files. |
+| Mutation score | Supplementary measure of the ability of generated tests to detect seeded faults. |
+
+Coverage summaries include only runs with usable coverage measurements. Missing coverage values are not treated as zero.
+
+Mutation testing was performed using `mutmut 3.10.0`. Each of the six model–strategy conditions was evaluated against 504 mutants across 29 targets that produced mutants. One target produced no mutants under the default operators. Equivalent mutants were not manually screened.
+
+## Statistical Analysis
+
+The statistical analysis compares the three prompting strategies across the 30 selected tasks.
+
+- The three repetitions are averaged at the task level for strategy comparisons.
+- Coverage comparisons use tasks with valid measurements for both strategies.
+- Mutation comparisons use the 29 targets that produced mutants.
+- Lower generation latency is considered better.
+- Task-paired bootstrap analysis uses 10,000 resamples and seed `20261208`.
+- Kendall's tau-b is used to describe agreement between strategy rankings across the two models in each repetition.
+
+Because only three prompting strategies are compared, ranking statistics are interpreted cautiously and are not treated as conclusive evidence of ranking stability.
+
+## Repository Structure
+
+The repository is organized into the following main directories and files:
 
 | Path | Contents |
 |---|---|
-| `paper/` | Final Paper|
-| `analysis/Notebooks/` | Colab launcher notebook |
-| `analysis/Results/` | Saved condition summaries, ranking tables, bootstrap comparisons, and `RESULTS_SUMMARY.md` |
-| `analysis/Figures/` | Six saved plots for pass rate, latency, coverage, mutation score, test-reached mutation score, and rank agreement |
-| `data/benchmark/` | 164-task HumanEvalPlus source data, selected-task mapping, and upstream license notices |
-| `data/raw/` | 90 prompts, the original 360-row checkpoint, the 540-row checkpoint, 540 generated tests, manifests, model revisions, and generation/repetition-3 environment logs |
-| `data/derived/` | Reconciled 540-run outcomes, corrected coverage, condition summaries, paired bootstrap tables, and the repetition-3 evaluation audit |
-| `data/sensitivity/` | Extraction, import, Record 51, and no-token-limit mutation sensitivity records |
-| `reproducibility/` | Prompt-builder, environment records, and reproduction notes |
-| `CITATION.cff` | Citation metadata for the repository |
+| `paper/` | Research manuscript in Markdown format and its figures. |
+| `data/benchmark/` | HumanEvalPlus source data, the selected 30 task files, task mapping, and upstream license notices. |
+| `data/raw/` | Prompts, generation checkpoint, generated-test package and manifest, model revisions, and environment log. |
+| `data/derived/` | Reconciled record-level results and derived coverage, ranking, latency, and mutation tables. |
+| `data/sensitivity/` | Extraction and import sensitivity audits, including the Record 51 review. |
+| `analysis/scripts/` | Scripts for saved-data analysis, test extraction, ranking, and mutation analysis. |
+| `reproducibility/` | Environment requirements, prompt-builder, and reproduction instructions. |
+| `CITATION.cff` | Citation metadata for the research artifact. |
 
-`data/benchmark/targets/` currently contains its README but not the 30 generated target `.py` files. The supplied prompt-builder can reconstruct them from the saved benchmark data and task mapping.
+## Reproducibility and Limitations
 
-## Reproduction status and limitations
+The repository provides the retained experimental records, generated test files, manifests, model revision information, environment information, and analysis artifacts.
 
-The archive preserves the model outputs, generated test package, result tables, notebook, and figures. The original model-generation script is unavailable, and the quantization mode was not recorded, so the model generations cannot be reproduced exactly.
+The supplied `reproducibility/prompt_builder.py` can reconstruct the task-selection and prompt-construction process.
 
-The included notebook currently refers to `analysis/scripts/analyze_results.py` and `analysis/scripts/generate_paper_figures.py`, but those scripts are **not present in this ZIP**. The saved tables and figures can be inspected directly; rerunning their full analysis from the input CSVs requires those scripts to be added. See [`reproducibility/README.md`](reproducibility/README.md) for the available artifacts and known gaps.
+However, the original generation script and quantization configuration were not retained. Consequently, the exact original 540 model generations cannot be guaranteed to be regenerated from the repository.
 
-Generation used a Google Colab Tesla T4 GPU with `max_new_tokens=512`, `temperature=0.2`, `top_p=0.95`, and `top_k=50`. The original 360-run evaluation and the added repetition-3 evaluation used different Python and coverage.py versions; this environment difference is reported in the manuscript.
+The saved-data analysis scripts operate on the archived experimental results and do not require calling an LLM to reproduce the reported analysis.
 
-## Data attribution
+For detailed reproduction instructions and known limitations, see:
 
-The benchmark is HumanEvalPlus, based on OpenAI HumanEval. Upstream Apache-2.0 and MIT license texts and source links are included under [`data/benchmark/licenses/`](data/benchmark/licenses/). This repository does not add a blanket license for the manuscript or research artifacts.
+[`reproducibility/README.md`](reproducibility/README.md)
 
+## Dataset Attribution
+
+The benchmark used in this research is **HumanEvalPlus**, which extends the original HumanEval benchmark with additional tests.
+
+The original dataset contains 164 tasks. This study selects a stratified subset of 30 tasks for the experiment.
+
+Dataset source:
+
+https://huggingface.co/datasets/evalplus/humanevalplus
+
+HumanEvalPlus is based on the original HumanEval benchmark. The repository includes the relevant upstream license texts and source links under:
+
+`data/benchmark/licenses/`
+
+## Citation
+
+If you use this repository or refer to the research, please cite the manuscript and the associated research artifacts.
+
+Citation metadata is provided in:
+
+`CITATION.cff`
+
+## Authors
+
+- Aya Nassar
+- Sohaila Ihab
